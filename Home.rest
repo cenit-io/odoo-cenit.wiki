@@ -69,6 +69,8 @@ Fields
 
   It identifies the *Library* and must therefore be unique.
 
+----
+
 Schemas
 +++++++
 
@@ -98,6 +100,8 @@ Fields
 + ``schema``: string
 
   The actual JSON schema describing the data.
+
+----
 
 Data types
 ++++++++++
