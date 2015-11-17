@@ -1,8 +1,8 @@
-=========================
-Cenit Integrations Client
-=========================
+==============================
+Cenit Integrations Odoo Client
+==============================
 
-Cenit Integrations Client allows you to integrate your Odoo system with many
+Cenit Integrations Odoo Client allows you to integrate your Odoo system with many
 third party services available over the internet using the `Cenit.io`_
 platform as data integrator.
 
@@ -17,7 +17,7 @@ Overview
 Requirements
 ============
 
-The Cenit Integrations Client requires a few additional Python packages to be
+The Cenit Integrations Odoo Client requires a few additional Python packages to be
 installed on your system. These dependencies can be easily installed using
 **pip** as follows:
 
@@ -37,7 +37,7 @@ Actual package names depend on your specific system.
 Documentation
 =============
 
-The Cenit Integrations Client groups its provided models in two categories
+The Cenit Integrations Odoo Client groups its provided models in two categories
 describing *what* data you want to be able to send/receive and *when* you want
 to send/receive the data.
 
@@ -241,8 +241,8 @@ License
 
     All rights reserved.
 
-    Cenit Integrations Client is licensed under the LGPL license.  You can
-    redistribute and/or modify the Cenit Integrations Client according to the
+    Cenit Integrations Odoo Client is licensed under the LGPL license.  You can
+    redistribute and/or modify the Cenit Integrations Odoo Client according to the
     terms of the license.
 
 .. _Cenit.io: https://cenit.io
